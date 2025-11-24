@@ -1,0 +1,26 @@
+### listar linias
+GET localhost:3000/api/lineas
+
+### crear linias
+POST localhost:3000/api/lineas
+Content-Type: application/json
+
+{
+  "codigo": "TRW001",
+  "nombre": "Tren amarillo",
+  "color": "amarillo"
+}
+
+### listar linea por id
+GET localhost:3000/api/lineas/1
+
+### actualizar linea
+PATCH localhost:3000/api/lineas/1
+Content-Type: application/json
+
+{
+  "codigo": "TR001"
+}
+
+### elimiar linea
+DELETE localhost:3000/api/lineas/1

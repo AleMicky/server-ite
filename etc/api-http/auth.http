@@ -1,0 +1,9 @@
+### GET request to example server
+POST localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "usuario": "admin",
+  "password": "123456"
+}
+###
